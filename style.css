@@ -1,0 +1,47 @@
+html {
+    scroll-behavior: smooth;
+  }
+
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+  
+  section {
+    padding-top: 80px;
+  }
+  
+  .card {
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  h1, h2, h5 {
+    color: #222;
+  }
+  
+  .contact{
+    color: white;
+  }
+  .lead {
+    color: #555;
+  }
+  
+  .card-title {
+    font-weight: 600;
+  }
+  
+  .icon{
+    font-size: larger;
+  }
+
+  .icon:hover{
+    cursor: pointer;
+    color: rgb(84, 206, 243);
+  }
+  footer {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+  }
+    
